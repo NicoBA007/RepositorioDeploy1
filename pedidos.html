@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mimbres | Gestión de Pedidos</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <div id="app-container">
+
+        <aside id="sidebar">
+            <div id="logo">
+                <h1>Mimbres Cochabamba</h1>
+            </div>
+            <nav id="main-navigation">
+                <ul>
+                    <li><a href="estadisticas.html">Estadísticas</a></li>
+                    <li class="active-nav-item"><a href="pedidos.html">Pedidos</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="clientes.html">Clientes</a></li>
+                    <li><a href="index.html">Configuración</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+
+            <header id="page-header">
+                <a href="#">Ver sitio</a>
+                <div id="user-info">Hola, Nicolás</div>
+            </header>
+
+            <section id="page-controls">
+                <h2>Gestión de Pedidos</h2>
+                <div id="search-export-area">
+                    <input type="search" placeholder="Buscar por pedido o nombre del cliente...">
+                    <button>Exportar</button>
+                    <select>
+                        <option>Todos los Pedidos</option>
+                        <option>Pendientes (7 días)</option>
+                        <option>Últimos 30 días</option>
+                    </select>
+                </div>
+            </section>
+
+            <section id="order-summary" class="widget">
+                <div class="summary-item">
+                    <span>Pedidos Pendientes</span>
+                    <strong>12</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Pedidos Enviados Hoy</span>
+                    <strong>5</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Pedidos Totales (30 días)</span>
+                    <strong>45</strong>
+                </div>
+            </section>
+
+            <section id="orders-table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID de Pedido</th>
+                            <th>Cliente</th>
+                            <th>Fecha</th>
+                            <th>Total</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#001258</td>
+                            <td>Ana Torres</td>
+                            <td>2024-10-31</td>
+                            <td>$185.00</td>
+                            <td><span class="status-tag status-processed">PROCESADO</span></td>
+                            <td><button>Editar</button> <button>Ver</button></td>
+                        </tr>
+                        <tr>
+                            <td>#001259</td>
+                            <td>Marcos Rocha</td>
+                            <td>2024-10-30</td>
+                            <td>$310.00</td>
+                            <td><span class="status-tag status-completed">COMPLETADO</span></td>
+                            <td><button>Editar</button> <button>Ver</button></td>
+                        </tr>
+                        <tr>
+                            <td>#001260</td>
+                            <td>Luisa Fernandez</td>
+                            <td>2024-10-30</td>
+                            <td>$310.00</td>
+                            <td><span class="status-tag status-cancelled">CANCELADO</span></td>
+                            <td><button>Editar</button> <button>Ver</button></td>
+                        </tr>
+                        <tr>
+                            <td>#001261</td>
+                            <td>Pedro Giménez</td>
+                            <td>2024-10-29</td>
+                            <td>$45.00</td>
+                            <td><span class="status-tag">PENDIENTE</span></td>
+                            <td><button>Editar</button> <button>Ver</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <div id="pagination">
+                <button disabled>Anterior</button>
+                <span>1</span>
+                <button>Siguiente</button>
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

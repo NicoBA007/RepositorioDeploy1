@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mimbres | Estadísticas del Sitio</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <div id="app-container">
+
+        <aside id="sidebar">
+            <div id="logo">
+                <h1>Mimbres Cochabamba</h1>
+            </div>
+            <nav id="main-navigation">
+                <ul>
+                    <li class="active-nav-item"><a href="estadisticas.html">Estadísticas</a></li>
+                    <li><a href="pedidos.html">Pedidos</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="clientes.html">Clientes</a></li>
+                    <li><a href="index.html">Configuración</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+
+            <header id="page-header">
+                <a href="#">Ver sitio</a>
+                <div id="user-info">Hola, Nicolás</div>
+            </header>
+
+            <section id="dashboard-controls">
+                <h2>Estadísticas del Sitio</h2>
+                <div id="date-filter">
+                    <select>
+                        <option>Últimos 30 días</option>
+                        <option>Personalizado</option>
+                    </select>
+                </div>
+            </section>
+
+            <section id="dashboard-widgets-container">
+
+                <article class="widget" id="visits-chart">
+                    <h3>Visitas al Sitio</h3>
+                    <div class="chart-area">[Gráfico de Líneas de Visitas]</div>
+                    </article>
+
+                <article class="widget" id="top-products">
+                    <h3>Productos Más Vistos</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nombre del Producto</th>
+                                <th>Visitas</th>
+                                <th>Porcentaje</th>
+                                <th>Enlace</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Silla de Mimbre Artesanal</td>
+                                <td>890</td>
+                                <td>15.3%</td>
+                                <td><a href="#">Ver</a></td>
+                            </tr>
+                            <tr>
+                                <td>Cesto Tejido a Mano</td>
+                                <td>620</td>
+                                <td>10.7%</td>
+                                <td><a href="#">Ver</a></td>
+                            </tr>
+                            <tr>
+                                <td>Mesa Auxiliar de Madera</td>
+                                <td>450</td>
+                                <td>7.8%</td>
+                                <td><a href="#">Ver</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </article>
+
+                <article class="widget" id="traffic-sources">
+                    <h3>Orígenes de Tráfico</h3>
+                    <div class="chart-area">[Gráfico de Pastel]</div>
+                    <ul>
+                        <li>Búsqueda (40%)</li>
+                        <li>Redes Sociales (25%)</li>
+                        <li>Directo (35%)</li>
+                    </ul>
+                </article>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

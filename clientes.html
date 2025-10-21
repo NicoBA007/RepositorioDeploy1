@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mimbres | Gestión de Clientes</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <div id="app-container">
+
+        <aside id="sidebar">
+            <div id="logo">
+                <h1>Mimbres Cochabamba</h1>
+            </div>
+            <nav id="main-navigation">
+                <ul>
+                    <li><a href="estadisticas.html">Estadísticas</a></li>
+                    <li><a href="pedidos.html">Pedidos</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li class="active-nav-item"><a href="clientes.html">Clientes</a></li>
+                    <li><a href="index.html">Configuración</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+
+            <header id="page-header">
+                <a href="#">Ver sitio</a>
+                <div id="user-info">Hola, Nicolás</div>
+            </header>
+
+            <section id="page-controls">
+                <h2>Gestión de Clientes</h2>
+                <div id="actions-area">
+                    <input type="search" placeholder="Buscar por nombre, email o teléfono...">
+                    <button>Exportar Clientes (CSV)</button>
+                </div>
+            </section>
+
+            <section id="clients-table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nombre Completo</th>
+                            <th>Email</th>
+                            <th>Ubicación Principal</th>
+                            <th>Total Pedidos</th>
+                            <th>Valor Total</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ana Torres</td>
+                            <td>ana1@gmail.com</td>
+                            <td>Cochabamba, Bolivia</td>
+                            <td>14</td>
+                            <td>$850.50</td>
+                            <td><button>Ver</button> <button>Editar</button></td>
+                        </tr>
+                        <tr>
+                            <td>Marcos Rocha</td>
+                            <td>marcos.r@vtbook.com</td>
+                            <td>Santa Cruz, Bolivia</td>
+                            <td>3</td>
+                            <td>$120.00</td>
+                            <td><button>Ver</button> <button>Editar</button></td>
+                        </tr>
+                         <tr>
+                            <td>Luisa Fernández</td>
+                            <td>luisa.f@mail.com</td>
+                            <td>La Paz, Bolivia</td>
+                            <td>7</td>
+                            <td>$345.00</td>
+                            <td><button>Ver</button> <button>Editar</button></td>
+                        </tr>
+                         <tr>
+                            <td>Pedro Giménez</td>
+                            <td>pedro.g@email.com</td>
+                            <td>Cochabamba, Bolivia</td>
+                            <td>1</td>
+                            <td>$45.00</td>
+                            <td><button>Ver</button> <button>Editar</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <div id="footer-controls">
+                <div id="pagination">
+                    <button disabled>Anterior</button>
+                    <span>1</span>
+                    <button>Siguiente</button>
+                </div>
+                <div id="new-clients-summary" class="widget">
+                    <h3>Clientes Nuevos</h3>
+                    <p>18</p>
+                    <span>+12% (Últimos 30 días)</span>
+                </div>
+            </div>
+
+
+        </main>
+
+    </div>
+
+</body>
+</html>
